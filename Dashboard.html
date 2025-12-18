@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+</head>
+<body>
+    <header>
+        <h1>Dashboard</h1>
+        <form>
+            <label for="search">Search</label>
+            <input type="search" id="search" name="search">
+        </form>
+    </header>
+    <nav aria-label="Sidebar">
+        <ul>
+            <li>
+                <h3>Main</h3>
+                <ul>
+                    <li><a href="#">Dashboard</a></li>
+                    <li><a href="#">extra info</a></li>
+                </ul>
+            </li>
+
+            <li>
+                <h3>Settings</h3>
+                <ul>
+                    <li><a href="#">Profile</a></li>
+                    <li><a href="#">change profile</a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+    <main>
+        <section aria-labelledby="stats-title">
+            <h2 id="stats-title">Our statistics</h2>
+
+            <article>
+                <h3>Total Users</h3>
+                <p>550</p>
+            </article>
+
+            <article>
+                <h3>Revenue</h3>
+                <p>$8400</p>
+            </article>
+
+            <article>
+                <h3>Orders</h3>
+                <p>320</p>
+            </article>
+        </section>
+        <aside aria-labelledby="notifications-title">
+            <h2 id="notifications-title">Notifications</h2>
+
+            <ul>
+            <li>New user registered</li>
+            <li>Order  completed</li>
+            <li>System update available</li>
+            </ul>
+        </aside>
+        <section aria-labelledby="transactions-title">
+            <h2 id="transactions-title">Latest Transactions</h2>
+
+            <table>
+                <thead>
+                <tr>
+                    <th>User</th>
+                    <th>Amount</th>
+                    <th>Status</th>
+                </tr>
+                </thead>
+
+                <tbody>
+                <tr>
+                    <td>kareem</td>
+                    <td>$120</td>
+                    <td>Completed</td>
+                </tr>
+
+                <tr>
+                    <td>sayed</td>
+                    <td>$75</td>
+                    <td>Pending</td>
+                </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        <h3> Dashboard</h3>
+    </footer>
+
+</body>
+</html>

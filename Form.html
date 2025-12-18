@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>form</title>
+    </head>
+    <body>
+        <form>
+        <fieldset>
+            <legend>porsonal data</legend>
+            <label for="email">Email</label>
+            <input
+            type="email"
+            name="email"
+            aria-describedby="emailHint"
+            id=""
+            required
+            pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+            placeholder="name@anything.com"
+            />
+            <small id="emailHint"> Please enter a valid email address. </small>
+            <br />
+            <br />
+
+            <label for="phone-number">Phone number</label>
+            <input
+            type="number"
+            aria-describedby="phoneHint"
+            aria-invalid="false"
+            name="phone-number"
+            id=""
+            required
+            pattern="^(010|011|012|015)[0-9]{8}$"
+            placeholder="insert phone number"
+            />
+            <small id="phoneHint">
+            Must start with 010, 011, 012, or 015 and be 11 digits.
+            </small>
+
+            <br />
+            <br />
+            <label for="birthday">Your Birthday</label>
+            <input type="date" id="birthday" name="birthday" />
+            <br />
+            <br />
+        
+            <br />
+        
+            <label for="discription">Enter your description</label>
+            <br />
+            <textarea
+            name="discription"
+            id="discription"
+            cols="35"
+            placeholder="Tell us more about yourself..."
+            aria-describedby="descHint"
+            ></textarea>
+            <p id="descHint">Briefly describe your professional background.</p>
+        
+            <button type="submit">submit</button>
+        </fieldset>
+        </form>
+    </body>
+</html>
