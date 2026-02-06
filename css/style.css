@@ -1,0 +1,156 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:black ;
+}
+.cotainer{
+    margin-inline:220px ;
+    height: 91vh;
+    background-color: #02012B;
+    padding-inline: 50px;
+    padding: 30px;
+}
+header{
+    color: white;
+}
+nav{
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+}
+nav button {
+    background-color: #252541;
+    color: antiquewhite;
+    border-radius: 6px; 
+    border: none;
+}
+header h2 {
+    text-align: center;
+    font-size: 30px;
+    
+}
+form{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+form input{
+    width: 300px;
+    height: 30px;
+    border-radius: 10px;
+    background-color:#252541 ;
+    border: none;
+    color: white;
+    
+}
+form button{
+    height: 30px;
+    border-radius: 10px;
+    width: 70px;
+    background-color: #4657D9;
+    border: none;
+    color: white;
+}
+.maincontent{
+    
+    height: 75%;
+    width: 95%;
+    display: flex;
+    gap: 15px;
+    padding:15px ;
+}
+.temp{
+    height: 96%;
+    background-color: #252541;
+    width: 30%;
+    border-radius: 15px;
+    padding: 10px;
+    color: white;
+}
+.otherinfo{
+    height: 100%;
+    width: 65%;
+}
+.deg-box{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.temp .deg-box i{
+    margin-right: 3px;
+}
+.deg-box .btn{
+    height: 25px;
+    width: 70px;
+    border-radius: 7px;
+    background-color: #3C3A5F;
+    border: none;
+    color: aliceblue;
+}
+.color{
+    height: 45px;
+    background-color: #2F2F4B;
+    padding-inline: 10px;
+    border-radius: 7px;
+    margin-block: 10px;
+}
+.section1{
+    height: 65%;
+    width: 100%;
+}
+.section1 .box-image{
+    height: 60%;
+    width: 97%;
+    color: aliceblue;
+    background-image: url("../unnamed.jpg");
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    border-radius: 10px;
+    
+}
+.small-card-box{
+    height:30%;
+    width: 100%;
+    margin-top: 20px;
+
+    display: flex;
+    gap: 5px;
+}
+.small-card{
+    background-color: #252541;
+    width: 24%;
+    border-radius: 10px;
+    padding-left: 10px;
+    color: aliceblue;
+}
+.section2{
+    width: 100%;
+    height:30%;
+    color: aliceblue;
+    
+}
+.card-box{
+display: flex;
+    gap: 5px;
+    height: 70%;
+}
+.normal-card{
+    background-color: #252541;
+    width: 15%;
+    height: 100%;
+    border-radius: 7px;
+    padding: 3px;
+    text-align: center;
+}
+.normal-card i{
+    font-size: 25px;
+}
+.normal-card .deg-box{
+    margin-top: -20px;
+    padding-inline: 4px;
+}
